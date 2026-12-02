@@ -9,8 +9,6 @@ Cephas</a></h1>
 - 🌱 I’m currently Working on Mobile App(Android native)
 
 - 🤝 I’m available for freelancing.
-
-- 🌱 I’m currently learning Websockets && Springboot
   
 - 📫 How to reach me **gwethcephas01@gmail.com**
 
